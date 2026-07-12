@@ -15,8 +15,6 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/main.css" />
-    <link rel="stylesheet" href="./css/modal.css" />
-    <link rel="stylesheet" href="./css/mobile-menu.css" />
   </head>
   <body>
     <header class="page-header" id="header">
@@ -502,68 +500,72 @@
     </footer>
 
     <div class="mobile-menu" id="mobile-menu" data-menu>
-      <button
-        class="mobile-menu-close"
-        type="button"
-        aria-label="Close mobile menu"
-        data-menu-close
-      >
-        <svg class="mobile-menu-close-icon" width="8" height="8" fill="currentColor">
-          <use href="./images/icons.svg#icon-close"></use>
-        </svg>
-      </button>
-      <nav class="mobile-nav">
-        <ul class="mobile-nav-list">
-          <li><a class="mobile-nav-link current" href="./index.html" data-menu-link>Studio</a></li>
-          <li><a class="mobile-nav-link" href="#portfolio" data-menu-link>Portfolio</a></li>
-          <li><a class="mobile-nav-link" href="#footer" data-menu-link>Contacts</a></li>
-        </ul>
-      </nav>
-      <div class="mobile-menu-bottom">
-        <address class="mobile-contacts">
-          <ul class="mobile-contacts-list">
+      <div class="mobile-menu-container">
+        <button
+          class="mobile-menu-close"
+          type="button"
+          aria-label="Close mobile menu"
+          data-menu-close
+        >
+          <svg class="mobile-menu-close-icon" width="8" height="8" fill="currentColor">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav class="mobile-nav">
+          <ul class="mobile-nav-list">
             <li>
-              <a class="mobile-contacts-link mobile-phone" href="tel:+110001111111">
-                +11 (000) 111-11-11
+              <a class="mobile-nav-link current" href="./index.html" data-menu-link>Studio</a>
+            </li>
+            <li><a class="mobile-nav-link" href="#portfolio" data-menu-link>Portfolio</a></li>
+            <li><a class="mobile-nav-link" href="#footer" data-menu-link>Contacts</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu-bottom">
+          <address class="mobile-contacts">
+            <ul class="mobile-contacts-list">
+              <li>
+                <a class="mobile-contacts-link mobile-phone" href="tel:+110001111111">
+                  +11 (000) 111-11-11
+                </a>
+              </li>
+              <li>
+                <a class="mobile-contacts-link" href="mailto:info@devstudio.com">
+                  info@devstudio.com
+                </a>
+              </li>
+            </ul>
+          </address>
+          <ul class="mobile-social-list">
+            <li>
+              <a class="mobile-social-link" href="#" aria-label="Instagram">
+                <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
               </a>
             </li>
             <li>
-              <a class="mobile-contacts-link" href="mailto:info@devstudio.com">
-                info@devstudio.com
+              <a class="mobile-social-link" href="#" aria-label="Twitter">
+                <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="mobile-social-link" href="#" aria-label="Facebook">
+                <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="mobile-social-link" href="#" aria-label="LinkedIn">
+                <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
               </a>
             </li>
           </ul>
-        </address>
-        <ul class="mobile-social-list">
-          <li>
-            <a class="mobile-social-link" href="#" aria-label="Instagram">
-              <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
-                <use href="./images/icons.svg#icon-instagram"></use>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a class="mobile-social-link" href="#" aria-label="Twitter">
-              <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
-                <use href="./images/icons.svg#icon-twitter"></use>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a class="mobile-social-link" href="#" aria-label="Facebook">
-              <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
-                <use href="./images/icons.svg#icon-facebook"></use>
-              </svg>
-            </a>
-          </li>
-          <li>
-            <a class="mobile-social-link" href="#" aria-label="LinkedIn">
-              <svg class="mobile-social-icon" width="24" height="24" fill="currentColor">
-                <use href="./images/icons.svg#icon-linkedin"></use>
-              </svg>
-            </a>
-          </li>
-        </ul>
+        </div>
       </div>
     </div>
 

@@ -2,11 +2,8 @@
   position: fixed;
   inset: 0;
   z-index: 1000;
-  display: flex;
-  flex-direction: column;
   width: 100%;
   height: 100vh;
-  padding: 72px 16px 40px;
   background-color: var(--white-color);
   opacity: 0;
   visibility: hidden;
@@ -16,6 +13,16 @@
   transition-timing-function: var(--transition-function);
   pointer-events: none;
   overflow-y: auto;
+}
+
+.mobile-menu-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 72px 16px 40px;
 }
 
 .mobile-menu.is-open {
@@ -108,9 +115,6 @@
 
 .mobile-phone {
   color: var(--accent-color);
-  font-size: 24px;
-  font-weight: 700;
-  line-height: 1.11;
 }
 
 .mobile-social-list {
