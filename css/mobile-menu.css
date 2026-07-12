@@ -1,0 +1,146 @@
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  padding: 72px 16px 40px;
+  background-color: var(--white-color);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(100%);
+  transition-property: transform, opacity, visibility;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+  pointer-events: none;
+  overflow-y: auto;
+}
+
+.mobile-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.mobile-menu-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  padding: 0;
+  color: var(--dark-color);
+  background-color: #e7e9fc;
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.mobile-menu-close:hover,
+.mobile-menu-close:focus {
+  border-color: var(--pressed-color);
+  color: var(--white-color);
+  background-color: var(--pressed-color);
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+
+.mobile-nav-link {
+  color: var(--dark-color);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+  transition-property: color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:focus,
+.mobile-nav-link.current {
+  color: var(--pressed-color);
+}
+
+.mobile-menu-bottom {
+  margin-top: auto;
+}
+
+.mobile-contacts {
+  margin-bottom: 48px;
+  font-style: normal;
+}
+
+.mobile-contacts-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+}
+
+.mobile-contacts-link {
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  transition-property: color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.mobile-contacts-link:hover,
+.mobile-contacts-link:focus {
+  color: var(--pressed-color);
+}
+
+.mobile-phone {
+  color: var(--accent-color);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.11;
+}
+
+.mobile-social-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 280px;
+}
+
+.mobile-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--light-color);
+  background-color: var(--accent-color);
+  transition-property: background-color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.mobile-social-link:hover,
+.mobile-social-link:focus {
+  background-color: var(--pressed-color);
+}
+
+@media screen and (min-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+}

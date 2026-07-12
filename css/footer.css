@@ -1,0 +1,193 @@
+.footer {
+  padding: 96px 0;
+  background-color: var(--dark-color);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 72px;
+}
+
+.footer-logo {
+  display: block;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.footer-logo span {
+  color: var(--light-color);
+}
+
+.footer-text {
+  width: 264px;
+  color: var(--light-color);
+}
+
+.footer-social {
+  width: 100%;
+}
+
+.footer-social-title {
+  margin-bottom: 16px;
+  color: var(--white-color);
+  text-align: center;
+  font-weight: 500;
+}
+
+.footer-social-list {
+  display: flex;
+  justify-content: center;
+  column-gap: 16px;
+}
+
+.footer-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--light-color);
+  background-color: var(--accent-color);
+  transition-property: background-color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: var(--success-color);
+}
+
+.footer-subscribe {
+  width: 100%;
+}
+
+.footer-subscribe-title {
+  margin-bottom: 16px;
+  color: var(--white-color);
+  text-align: center;
+  font-weight: 500;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.subscribe-input {
+  width: 288px;
+  height: 40px;
+  border: 1px solid var(--white-color);
+  border-radius: 4px;
+  padding: 8px 16px;
+  color: var(--white-color);
+  background-color: transparent;
+  outline: transparent;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  transition-property: border-color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.subscribe-input::placeholder {
+  color: var(--white-color);
+}
+
+.subscribe-input:focus {
+  border-color: var(--success-color);
+}
+
+.subscribe-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-width: 165px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 24px;
+  color: var(--white-color);
+  background-color: var(--accent-color);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  transition-property: background-color;
+  transition-duration: var(--transition-speed);
+  transition-timing-function: var(--transition-function);
+}
+
+.subscribe-button:hover,
+.subscribe-button:focus {
+  background-color: var(--success-color);
+}
+
+.subscribe-icon {
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .footer-container {
+    align-items: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .footer-container {
+    max-width: 584px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 72px 24px;
+  }
+
+  .footer-logo,
+  .footer-social-title,
+  .footer-subscribe-title {
+    text-align: left;
+  }
+
+  .footer-social {
+    width: auto;
+  }
+
+  .footer-subscribe {
+    width: auto;
+  }
+
+  .subscribe-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .subscribe-input {
+    width: 264px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+
+  .footer-container {
+    max-width: 1158px;
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+
+  .footer-social {
+    margin-left: 120px;
+  }
+
+  .footer-subscribe {
+    margin-left: auto;
+  }
+}
